@@ -1,0 +1,22 @@
+===================================
+      Welcome to Simple Chatbot
+Type 'bye' to exit the chat.
+===================================
+
+You: hello
+Bot: Hello! How can I help you?
+
+You: what is your name
+Bot: My name is RuleBot.
+
+You: how are you
+Bot: I am fine. Thanks for asking!
+
+You: time
+Bot: Current Time is 15:45:20
+
+You: thank you
+Bot: You're welcome!
+
+You: bye
+Bot: Goodbye! Have a nice day.
