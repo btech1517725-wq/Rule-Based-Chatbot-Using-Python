@@ -285,44 +285,40 @@ Through this project, I gained practical experience in:
 
 The chatbot can be enhanced with additional functionalities:
 
-Add more predefined questions and responses.
+- Add more predefined questions and responses.
+- Implement keyword-based matching.
+- Introduce regular expressions for flexible input recognition.
+- Add a graphical interface using Tkinter.
+- Implement conversation history.
+- Add voice input and speech output.
+- Support multiple languages.
+- Integrate Natural Language Processing techniques.
+- Explore Machine Learning-based response generation.
 
-Implement keyword-based matching.
+---
 
-Introduce regular expressions for flexible input recognition.
+## ⚠️ Current Limitations
 
-Add a graphical interface using Tkinter.
+- The chatbot responds only to predefined phrases.
+- It does not understand the meaning or context of arbitrary sentences.
+- It does not use Machine Learning or Deep Learning.
+- It cannot learn new responses automatically.
+- The current implementation uses exact phrase matching after converting input to lowercase.
 
-Implement conversation history.
+---
 
-Add voice input and speech output.
+## 👨‍💻 Author
 
-Support multiple languages.
-
-Integrate Natural Language Processing techniques.
-
-Explore Machine Learning-based response generation.
-
-⚠️ Current Limitations
-
-The chatbot responds only to predefined phrases.
-
-It does not understand the meaning or context of arbitrary sentences.
-
-It does not use Machine Learning or Deep Learning.
-
-It cannot learn new responses automatically.
-
-The current implementation uses exact phrase matching after converting input to lowercase.
-
-👨‍💻 Author
-
-Raunak
+**Raunak**
 
 GitHub: https://github.com/btech1517725-wq
 
-⭐ Acknowledgement
+---
+
+## ⭐ Acknowledgement
 
 This project was developed as part of the CodeSoft Internship Program.
 
 Working on this project helped me understand the fundamentals of conversational systems and how simple rule-based logic can be used to create interactive applications using Python.
+
+
